@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct Ingles_2_0App: App {
+    @StateObject var splashVM = SplashViewModel()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SplashView(viewModel: splashVM)
         }
     }
 }
+
